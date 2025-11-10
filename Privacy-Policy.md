@@ -15,4 +15,4 @@
 
 ## 3. 联系方式
 
-如果您对本隐私政策有任何疑问，请通过 [此处填写您的联系邮箱或GitHub仓库链接] 与我们联系。
+如果您对本隐私政策有任何疑问，请通过本项目的 [GitHub Issues 页面](https://github.com/yang-kun-long/OCR-Box/issues) 提交 issue 与我们联系。
